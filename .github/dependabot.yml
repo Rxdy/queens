@@ -4,6 +4,7 @@ version: 2
 updates:
   - package-ecosystem: npm
     directory: "/front"
+    target-branch: dev
     schedule:
       interval: weekly
       day: monday
@@ -15,6 +16,7 @@ updates:
         update-types: [minor, patch]
   - package-ecosystem: pip
     directory: "/"
+    target-branch: dev
     schedule:
       interval: weekly
       day: monday
@@ -26,6 +28,7 @@ updates:
         update-types: [minor, patch]
   - package-ecosystem: pip
     directory: "/TRM"
+    target-branch: dev
     schedule:
       interval: weekly
       day: monday
@@ -37,6 +40,7 @@ updates:
         update-types: [minor, patch]
   - package-ecosystem: pip
     directory: "/baseline-8queens"
+    target-branch: dev
     schedule:
       interval: weekly
       day: monday
@@ -48,6 +52,7 @@ updates:
         update-types: [minor, patch]
   - package-ecosystem: docker
     directory: "/front"
+    target-branch: dev
     schedule:
       interval: weekly
       day: monday
@@ -56,6 +61,7 @@ updates:
     open-pull-requests-limit: 5
   - package-ecosystem: docker
     directory: "/TRM"
+    target-branch: dev
     schedule:
       interval: weekly
       day: monday
@@ -64,6 +70,7 @@ updates:
     open-pull-requests-limit: 5
   - package-ecosystem: docker
     directory: "/baseline-8queens"
+    target-branch: dev
     schedule:
       interval: weekly
       day: monday
@@ -72,6 +79,7 @@ updates:
     open-pull-requests-limit: 5
   - package-ecosystem: docker-compose
     directory: "/"
+    target-branch: dev
     schedule:
       interval: weekly
       day: monday
@@ -80,6 +88,7 @@ updates:
     open-pull-requests-limit: 5
   - package-ecosystem: github-actions
     directory: "/"
+    target-branch: dev
     schedule:
       interval: weekly
       day: monday
